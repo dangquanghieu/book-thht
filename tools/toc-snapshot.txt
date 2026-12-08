@@ -1,4 +1,4 @@
-# Mục lục (outline) PDF v2026-12-04, 349 trang. File do tools/release.py sinh; đừng sửa tay.
+# Mục lục (outline) PDF v2026-12-08, 351 trang. File do tools/release.py sinh; đừng sửa tay.
 # <thụt lề theo cấp><tiêu đề>\t<trang>
 Lời nói đầu	11
 Ký hiệu và chữ viết tắt	13
@@ -11,8 +11,8 @@ Chương 1. Những khái niệm cơ bản về tín hiệu và hệ thống	19
   1.4. Các phép toán thực hiện trên tín hiệu	24
   1.5. Một số dạng tín hiệu cơ bản	29
   1.6. Định nghĩa và phân loại hệ thống	37
-  1.7. Ghép nối hệ thống	37
-  1.8. Các thuộc tính của hệ thống	38
+  1.7. Ghép nối hệ thống	38
+  1.8. Các thuộc tính của hệ thống	39
   Tóm tắt chương	42
   Bài tập	43
   Đáp số bài tập	50
@@ -32,51 +32,51 @@ Chương 3. Các phép biến đổi Fourier	95
   3.1. Đặt vấn đề	96
   3.2. Chuỗi Fourier cho tín hiệu liên tục, tuần hoàn	97
   3.3. Chuỗi Fourier cho tín hiệu rời rạc theo thời gian	114
-  3.4. Biến đổi Fourier cho tín hiệu liên tục	119
-  3.5. Đáp ứng tần số và khái niệm bộ lọc	131
-  3.6. Biến đổi Fourier cho tín hiệu rời rạc	142
-  Tóm tắt chương	154
-  Bài tập	155
-  Đáp số bài tập	163
-Chương 4. Định lý lấy mẫu	169
-  4.1. Đặt vấn đề và phát biểu định lý	169
-  4.2. Chứng minh định lý lấy mẫu	171
-  4.3. Lấy mẫu bằng dãy xung đơn vị	172
-  4.4. Phổ của tín hiệu rời rạc x[n]	176
-  4.5. Xử lý tín hiệu liên tục bằng hệ thống rời rạc	177
-  4.6. Lấy mẫu trên miền tần số: Biến đổi Fourier rời rạc (DFT)	178
-  Tóm tắt chương	185
-  Bài tập	186
-  Đáp số bài tập	191
-Chương 5. Biến đổi z	199
-  5.1. Định nghĩa biến đổi z và miền hội tụ	199
-  5.2. Các tính chất của biến đổi z	206
-  5.3. Biến đổi z ngược	211
-  5.4. Phân tích hệ thống trên miền z	217
-  5.5. Biến đổi z một phía	229
-  Tóm tắt chương	231
-  Bài tập	232
-  Đáp số bài tập	238
-Chương 6. Biến đổi Laplace	247
-  6.1. Định nghĩa biến đổi Laplace và miền hội tụ	247
-  6.2. Các tính chất của biến đổi Laplace	251
-  6.3. Biến đổi Laplace ngược	255
-  6.4. Phân tích hệ thống trên miền s	257
-  6.5. Biểu đồ Bode	264
-  6.6. Bộ lọc tương tự	277
-  6.7. Biến đổi Laplace một phía	287
-  Tóm tắt chương	288
-  Bài tập	289
-  Đáp số bài tập	294
-Chương 7. Hệ thống thông tin	301
-  7.1. Khái niệm hệ thống thông tin	301
-  7.2. Điều chế / giải điều chế	302
-  7.3. Nguyên lý thông tin số*	306
-  7.4. Kỹ thuật OFDM*	322
-  Tóm tắt chương	327
-  Bài tập	327
-  Đáp số bài tập	332
-Lời cuối sách	337
-Phụ lục A. Bảng đối chiếu các phép biến đổi	339
-Phụ lục B. Thuật ngữ Việt–Anh	343
-Tài liệu tham khảo	349
+  3.4. Biến đổi Fourier cho tín hiệu liên tục	120
+  3.5. Đáp ứng tần số và khái niệm bộ lọc	132
+  3.6. Biến đổi Fourier cho tín hiệu rời rạc	143
+  Tóm tắt chương	155
+  Bài tập	156
+  Đáp số bài tập	164
+Chương 4. Định lý lấy mẫu	171
+  4.1. Đặt vấn đề và phát biểu định lý	171
+  4.2. Chứng minh định lý lấy mẫu	173
+  4.3. Lấy mẫu bằng dãy xung đơn vị	174
+  4.4. Phổ của tín hiệu rời rạc x[n]	178
+  4.5. Xử lý tín hiệu liên tục bằng hệ thống rời rạc	179
+  4.6. Lấy mẫu trên miền tần số: Biến đổi Fourier rời rạc (DFT)	180
+  Tóm tắt chương	187
+  Bài tập	188
+  Đáp số bài tập	193
+Chương 5. Biến đổi z	201
+  5.1. Định nghĩa biến đổi z và miền hội tụ	201
+  5.2. Các tính chất của biến đổi z	208
+  5.3. Biến đổi z ngược	213
+  5.4. Phân tích hệ thống trên miền z	219
+  5.5. Biến đổi z một phía	231
+  Tóm tắt chương	233
+  Bài tập	234
+  Đáp số bài tập	240
+Chương 6. Biến đổi Laplace	249
+  6.1. Định nghĩa biến đổi Laplace và miền hội tụ	249
+  6.2. Các tính chất của biến đổi Laplace	253
+  6.3. Biến đổi Laplace ngược	258
+  6.4. Phân tích hệ thống trên miền s	260
+  6.5. Biểu đồ Bode	266
+  6.6. Bộ lọc tương tự	279
+  6.7. Biến đổi Laplace một phía	289
+  Tóm tắt chương	290
+  Bài tập	291
+  Đáp số bài tập	296
+Chương 7. Hệ thống thông tin	303
+  7.1. Khái niệm hệ thống thông tin	303
+  7.2. Điều chế / giải điều chế	304
+  7.3. Nguyên lý thông tin số*	308
+  7.4. Kỹ thuật OFDM*	324
+  Tóm tắt chương	329
+  Bài tập	329
+  Đáp số bài tập	334
+Lời cuối sách	339
+Phụ lục A. Bảng đối chiếu các phép biến đổi	341
+Phụ lục B. Thuật ngữ Việt–Anh	345
+Tài liệu tham khảo	351
